@@ -1,0 +1,124 @@
+.demo-card-header-pic .card-header {
+  height: 40vw;
+  background-size: cover;
+  background-position: center;
+  color: #fff;
+}
+
+.demo-card-header-pic .card-content-padding .date {
+  color: #8e8e93;
+}
+
+.texto_pupular {
+  margin: 0;                
+  font-size: 25px;
+  font-weight: 600;
+  color: #333;
+}
+
+.texto_seeall {
+  font-size: 12px;
+  text-decoration: none;    
+  color: #666;
+  margin: 0;                
+  line-height: 1;
+  text-align: right ;
+}
+
+.texto_card{
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.boton_lado {
+  background-color: #000; 
+  color: #fff;            
+  width: 32px;            
+  height: 32px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 6px;     
+  cursor: pointer;
+}
+
+.boton_lado i {
+  font-size: 20px;        
+}
+
+.texto_boton{
+  font-weight: bold; 
+  font-size: 18px; 
+  color: #000;
+}
+
+h3.no-margin {
+  margin: 0 !important;
+  line-height: 1;
+}
+
+.image-container {
+  display: flex;
+  justify-content: flex-end; 
+}
+
+.pizza-img {
+  width: 120%;              
+  max-width: none;          
+  margin-right: -20px;       
+  display: block;
+}
+
+.boton {
+  margin: 0 auto;
+  background-color: #000; 
+  color: #fff;            
+  width: 32px;            
+  height: 32px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 6px;     
+  cursor: pointer;
+}
+
+.iconos_footer{
+  color: #000;
+  font-size: 30px;
+}
+
+.texto_correo{
+  color: #8e8e93;
+}
+
+.margin_card{
+  margin: 15px;
+  border-radius: 10px;
+}
+
+.borde{
+  border-radius: 5px;
+}
+
+.panel_icon{
+  color: white;
+  background-color: #000;
+  border-radius: 5px;
+  font-size: 20px;
+  padding: 5px;
+  justify-content: center;
+}
+
+.boton_categorias{
+  margin:  auto;
+  background-color: #000; 
+  color: #fff;            
+  width: 32px;            
+  height: 32px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 6px;     
+  cursor: pointer;
+  font-size: 25px;
+}
